@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+package-lock.json
+
+# Production builds
+dist/
+
+# Environment Variables & Private Passwords (CRITICAL SECURITY!)
+.env
+.env.local
+.env.production
+.env.development
+backend/.env
+
+# System Files & Logs
+*.log
+.DS_Store
+.system_generated/
